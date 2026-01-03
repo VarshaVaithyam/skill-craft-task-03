@@ -1,2 +1,3 @@
-# skill-craft-task-03
-stopwatch
+# stopwatch
+
+A new Flutter project.
